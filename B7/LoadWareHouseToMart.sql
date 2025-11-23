@@ -1,0 +1,2 @@
+SELECT * FROM agg
+SELECT * FROM dimdate

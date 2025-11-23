@@ -1,0 +1,7 @@
+﻿variable,value
+url,"""https://cellphones.com.vn/mobile.html"""
+csvPath,"""D:\CrawlProducts\B1\products_detailed.csv"""
+driverPath,"""D:\CrawlProducts\B1\chromedriver-win64\chromedriver.exe"""
+webBrowserPath,"""C:\Program Files\Google\Chrome\Application\chrome.exe"""
+crawToolPath,"""D:\CrawlProducts"""
+toolPath,"""CrawlProducts.java"""
